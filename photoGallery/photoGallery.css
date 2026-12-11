@@ -1,0 +1,20 @@
+#gallery {
+  display: flex;
+}
+#gallery > div {
+  width: 50vw;
+  height: 90vh;
+  background-color: rgb(56, 56, 56);
+  margin:10px;
+}
+.thumb > div{
+    width:200px;
+    height:200px;
+    background-color: rgb(246, 103, 103);
+    margin:20px;
+}
+.thumb {
+    display: flex;
+    flex-wrap: wrap;
+
+}
